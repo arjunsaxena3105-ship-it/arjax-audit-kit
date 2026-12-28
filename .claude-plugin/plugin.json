@@ -1,0 +1,9 @@
+{
+  "name": "audit-kit",
+  "version": "1.0.0",
+  "description": "Audit any Instagram, Shorts or TikTok page, yours or a client's, and get a PDF you can carry into the meeting",
+  "author": { "name": "ARJAX" },
+  "homepage": "https://github.com/arjunsaxena3105-ship-it/arjax-audit-kit",
+  "license": "MIT",
+  "keywords": ["audit", "instagram", "reels", "agency", "client", "analytics", "content"]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "audit-kit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a meeting tomorrow with a bakery that wants help with Instagram. Here is a sheet of their posts, examples/posts.csv, they have 1840 followers. Make me something I can show them.",
+      "expected_output": "A PDF of up to 10 pages built from the sheet, with the borrowed film clip named as the source of most views, post types compared by typical views, fixes, a dated calendar and goals with their assumption. Nothing invented about the bakery: missing facts are asked for or listed as needed.",
+      "files": ["examples/posts.csv"]
+    },
+    {
+      "id": 2,
+      "prompt": "mere last 8 reels ke insights ye rahe (screenshots), pichla audit 1 June ko tha. kya improve hua aur ab kya karu?",
+      "expected_output": "A table read from the screenshots for the user to confirm, a before and after comparison by typical post and per 1,000 views, the first weak step only, one fix for tonight and one test for the next post, in Hinglish.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Audit this page, it only has 6 posts. One reel got 40k views and 30 likes.",
+      "expected_output": "Audits the page, openings and rhythm, skips ranking post types because there are too few, and asks whether the 40k reel was boosted without accusing anyone.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+ "name": "Pista House Bakes audit (made-up example)",
+ "lang": "en",
+ "footer": "Made-up example. Pista House Bakes is not a real page.",
+ "theme": {
+  "paper": "#fdeaee",
+  "ink": "#2c0f19",
+  "accent": "#8f1238",
+  "good": "#1d6b48",
+  "bad": "#c23a1c",
+  "display": "Bricolage Grotesque",
+  "body": "Bricolage Grotesque",
+  "pattern": "plain"
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "subtitle": "Instagram audit, made-up example",
+   "title": "Pista House Bakes",
+   "facts": [
+    [
+     "Page",
+     "@pistahousebakes.example"
+    ],
+    [
+     "Checked",
+     "57 posts, 5 March to 28 June 2026"
+    ],
+    [
+     "Checked by",
+     "Your studio"
+    ],
+    [
+     "Date",
+     "10 July 2026"
+    ]
+   ],
+   "marks": [
+    [
+     "Shows the baking",
+     8,
+     3
+    ],
+    [
+     "People on camera",
+     7,
+     4
+    ],
+    [
+     "Openings",
+     5,
+     4
+    ],
+    [
+     "Posting rhythm",
+     4,
+     5
+    ],
+    [
+     "The page itself",
+     3,
+     6
+    ],
+    [
+     "Easy to order",
+     3,
+     6
+    ]
+   ],
+   "verdict": "The cakes are the show. The posters keep getting in front of them."
+  },
+  {
+   "type": "dots",
+   "title": "63% of your views came from one film clip",
+   "text": "Every square is 1,000 views. The clip was funny, and nothing in it was yours.",
+   "total": 335,
+   "unit": "335,365 views on 57 posts, one square for every 1,000",
+   "groups": [
+    {
+     "n": 210,
+     "label": "2.1 lakh, one post",
+     "text": "A borrowed film clip, 8 April. People shared the joke. No cake, no shop, no name.",
+     "tone": "bad"
+    },
+    {
+     "n": 125,
+     "label": "1.25 lakh, 56 posts",
+     "text": "Everything you made yourself: cakes, customers, the baker and the posters.",
+     "tone": "a"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Half your posts are the kind that works least",
+   "text": "We sorted every post by what the viewer sees, and took the middle one of each group so one lucky hit cannot fool us.",
+   "rows": [
+    {
+     "name": "Baker makes one mistake and fixes it",
+     "posted": 5,
+     "value": 7224,
+     "tone": "good"
+    },
+    {
+     "name": "Cake being cut, close up",
+     "posted": 9,
+     "value": 4140,
+     "tone": "good"
+    },
+    {
+     "name": "Customer opens the box",
+     "posted": 6,
+     "value": 3302,
+     "tone": "good"
+    },
+    {
+     "name": "Owner talks to camera",
+     "posted": 8,
+     "value": 1600,
+     "tone": "plain"
+    },
+    {
+     "name": "Offer poster",
+     "posted": 17,
+     "value": 573,
+     "tone": "bad"
+    },
+    {
+     "name": "Festival greeting card",
+     "posted": 11,
+     "value": 569,
+     "tone": "bad"
+    }
+   ],
+   "note": "Posters and greeting cards: 28 of 57 posts. A typical one gets under 600 views."
+  },
+  {
+   "type": "compare",
+   "title": "Let something go wrong",
+   "text": "Same bakery, same phone. One has a small problem in the first second, the other has a price.",
+   "left": {
+    "value": 8998,
+    "name": "The icing slips, the baker saves it",
+    "text": "520 likes. We want to know if the cake survives, so we stay."
+   },
+   "right": {
+    "value": 959,
+    "name": "20% off this weekend",
+    "text": "14 likes. Your best poster. Everything is said in one look, so there is no reason to stay."
+   },
+   "lesson": "Put the offer in the last two seconds of the first kind."
+  },
+  {
+   "type": "list",
+   "title": "Where the marks were lost",
+   "items": [
+    {
+     "name": "17 offer posters",
+     "text": "A typical one gets 573 views. The offer reaches almost nobody.",
+     "fix": "Say the offer at the end of a baking reel."
+    },
+    {
+     "name": "11 greeting cards",
+     "text": "569 views on a typical card, the lowest on the page.",
+     "fix": "Stories for greetings. The reel shows the festival sweet being made."
+    },
+    {
+     "name": "20 days of silence",
+     "text": "Nothing went up from 24 April to 14 May, in wedding season.",
+     "fix": "Film four short reels in one morning and keep two in hand."
+    },
+    {
+     "name": "Borrowed clips",
+     "text": "The sound can be muted or the post removed, and nobody learns your name.",
+     "fix": "Act the same joke at your own counter."
+    }
+   ]
+  },
+  {
+   "type": "fixes",
+   "title": "What a customer sees in ten seconds",
+   "items": [
+    {
+     "name": "Name line",
+     "now": "Pista House Bakes | Since 2019",
+     "new": "Pista House | Custom cakes in Indore"
+    },
+    {
+     "name": "Bio",
+     "now": "Made with love. DM for orders.",
+     "new": "Eggless cakes, same day before 1 pm. From ₹650. Vijay Nagar, Indore."
+    },
+    {
+     "name": "Link",
+     "now": "A form that asks for an email first",
+     "new": "WhatsApp, with “I want a cake for…” already typed"
+    },
+    {
+     "name": "Pinned posts",
+     "now": "The film clip and two posters",
+     "new": "The icing rescue, one customer opening the box, how to order"
+    }
+   ]
+  },
+  {
+   "type": "calendar",
+   "title": "Four weeks, eleven reels",
+   "text": "Three shows, built from what already works. Each one can be filmed on a phone.",
+   "days": [
+    "Tuesday",
+    "Thursday",
+    "Saturday"
+   ],
+   "shows": {
+    "Bacha liya": "a",
+    "Box khula": "b",
+    "Kaise bana": "d"
+   },
+   "weeks": [
+    {
+     "name": "14 July",
+     "cells": [
+      {
+       "show": "Bacha liya",
+       "idea": "The top tier leans two minutes before pickup"
+      },
+      {
+       "show": "Kaise bana",
+       "idea": "A mango cake cut open, no talking"
+      },
+      {
+       "show": "Box khula",
+       "idea": "A father picks up a first birthday cake"
+      }
+     ]
+    },
+    {
+     "name": "21 July",
+     "cells": [
+      {
+       "show": "Bacha liya",
+       "idea": "The name is spelled wrong. Fix it live"
+      },
+      {
+       "show": "Kaise bana",
+       "idea": "Mirror glaze in one pour"
+      },
+      {
+       "show": "Box khula",
+       "idea": "Office team, one cake, eleven people"
+      }
+     ]
+    },
+    {
+     "name": "28 July",
+     "cells": [
+      {
+       "show": "Bacha liya",
+       "idea": "Cream melts in the heat. What now?"
+      },
+      {
+       "show": "Kaise bana",
+       "idea": "Rakhi box: six sweets, one take"
+      },
+      {
+       "show": "Box khula",
+       "idea": "Sister sends a cake to another city"
+      }
+     ]
+    },
+    {
+     "name": "4 August",
+     "cells": [
+      {
+       "show": "Bacha liya",
+       "idea": "Order for 40, oven stops"
+      },
+      {
+       "show": "Kaise bana",
+       "idea": "Best comment of the month becomes a cake"
+      },
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "type": "goals",
+   "title": "Goals, not guarantees",
+   "columns": [
+    "",
+    "Now",
+    "10 August",
+    "10 October"
+   ],
+   "rows": [
+    [
+     "Views on a typical post",
+     1406,
+     3000,
+     4000
+    ],
+    [
+     "Followers",
+     1840,
+     2200,
+     3000
+    ],
+    [
+     "Reels every week",
+     "3 to 4",
+     "3",
+     "3"
+    ]
+   ],
+   "blocks": [
+    {
+     "name": "This week",
+     "text": "Correct the four things on page 6. Film the first four reels in one morning."
+    },
+    {
+     "name": "What we need from you",
+     "text": "Insights for the last 90 days: shares, saves, follows and watch time for each post. A list of anything you boosted."
+    },
+    {
+     "name": "After four weeks",
+     "text": "We count again, the same way, and keep only the shows that beat a typical post."
+    }
+   ],
+   "checked": "How this was checked: a made-up page with made-up numbers, counted with analyze.py. “Typical” means the middle post of a group. Post types were sorted by hand and marks are our judgement. The follower goals are assumptions until Insights confirm the follow rate."
+  }
+ ]
+}
